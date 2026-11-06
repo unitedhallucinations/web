@@ -14,11 +14,24 @@
 }
 
 /* artist pages: same tokens, dark grey end of the palette */
-body.theme-dark {
+body.artist.theme-dark {
   --paper: #242427;
   --paper-hot: #343439;
   --ink: #f2ede1;
   --red: #ff3355;
+  --grey: #6f6d66;
+  --muted: #8a8880;
+}
+
+/* landing page: its own dark palette, tune these freely without
+   touching the artist pages above */
+body.landing.theme-dark {
+  --paper: #343439;
+  --paper-hot: #343439;
+  --ink: #d2e0e8;
+  --red: #0c0103;
+  --cyan: #13f2fe;
+  --magenta: #ff00bb;
   --grey: #6f6d66;
   --muted: #8a8880;
 }
@@ -235,6 +248,18 @@ h1 .ghost.magenta { color: var(--magenta); transform: translate(6px, 5px); z-ind
 }
 .cta:hover { transform: translateY(-2px); }
 .cta:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+
+/* ---------- landing, dark end of the palette ----------
+   the plate art is built for ink-on-paper, so on the dark theme the
+   multiply layers flip to screen and the ghost type becomes light. */
+.theme-dark .burst-layer,
+.theme-dark .rays,
+.theme-dark .redstar,
+.theme-dark .sacred,
+.theme-dark .sacred2,
+.theme-dark .spiral,
+.theme-dark h1 .ghost { mix-blend-mode: screen; }
+.theme-dark .burst-layer.ink { opacity: 0.45; }
 
 /* ---------- artist page ---------- */
 .sheet {
