@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>United Hallucinations — state press imprint</title>
-<meta name="description" content="A state press imprint. Four plates — Interplanetary craft, KøЯ, Energy Beings and Ferretosan — and 25 releases to stream.">
+<meta name="description" content="A state press imprint. Four plates — Interplanetary craft, KøЯ, Energy Beings and Ferretosan — and 27 releases to stream.">
 <link rel="canonical" href="https://unitedhallucinations.com/">
 <meta name="theme-color" content="#242427">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="United Hallucinations">
 <meta property="og:title" content="United Hallucinations — state press imprint">
-<meta property="og:description" content="A state press imprint. Four plates — Interplanetary craft, KøЯ, Energy Beings and Ferretosan — and 25 releases to stream.">
+<meta property="og:description" content="A state press imprint. Four plates — Interplanetary craft, KøЯ, Energy Beings and Ferretosan — and 27 releases to stream.">
 <meta property="og:url" content="https://unitedhallucinations.com/">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary">
@@ -40,7 +40,7 @@
         "@id": "https://unitedhallucinations.com/",
         "url": "https://unitedhallucinations.com/",
         "name": "United Hallucinations — state press imprint",
-        "description": "A state press imprint. Four plates — Interplanetary craft, KøЯ, Energy Beings and Ferretosan — and 25 releases to stream.",
+        "description": "A state press imprint. Four plates — Interplanetary craft, KøЯ, Energy Beings and Ferretosan — and 27 releases to stream.",
         "isPartOf": {
           "@id": "https://unitedhallucinations.com/#site"
         },
@@ -62,7 +62,7 @@
         "@id": "https://unitedhallucinations.com/#label",
         "name": "United Hallucinations",
         "url": "https://unitedhallucinations.com/",
-        "description": "A state press imprint. Four plates — Interplanetary craft, KøЯ, Energy Beings and Ferretosan — and 25 releases to stream.",
+        "description": "A state press imprint. Four plates — Interplanetary craft, KøЯ, Energy Beings and Ferretosan — and 27 releases to stream.",
         "logo": {
           "@type": "ImageObject",
           "url": "https://unitedhallucinations.com/favicon.svg"
@@ -130,13 +130,17 @@
 
   <nav>
     <div class="mark">UNITED<span>·</span>HALLUCINATIONS</div>
+    <div class="nav-actions">
+      <button class="bandcamp-link" type="button" id="bandcampTrigger" aria-haspopup="dialog" aria-controls="bandcampDialog" aria-label="Open Bandcamp">
+        <svg class="bandcamp-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M0 18.75l7.437-13.5H24l-7.438 13.5H0z"/></svg>
+      </button>
+    </div>
   </nav>
 
   <main class="hero" id="gate">
     <div class="burst-wrap" id="burstWrap" aria-hidden="true"></div>
 
     <div class="content">
-      <div class="eyebrow">state press — plate 01, off-register</div>
       <div class="title-wrap">
         <h1>
           <span class="ghost cyan" aria-hidden="true">United<br>Hallucinations</span>
@@ -154,6 +158,27 @@
     <span>est. off-register</span>
     <span>off-register edition</span>
   </footer>
+
+  <dialog class="bandcamp-dialog" id="bandcampDialog" aria-labelledby="bandcampDialogTitle">
+    <div class="bandcamp-dialog__inner">
+      <form method="dialog">
+        <button class="bandcamp-dialog__close" aria-label="Close">&times;</button>
+      </form>
+      <div class="eyebrow">state press — bandcamp</div>
+      <h2 id="bandcampDialogTitle">Open Bandcamp</h2>
+      <p>Two Bandcamp accounts. Choose the one you came for.</p>
+      <div class="bandcamp-options">
+        <a class="bandcamp-choice" href="https://unitedhallucinations.bandcamp.com" target="_blank" rel="noopener noreferrer">
+          <span class="bandcamp-choice__name">United Hallucinations</span>
+          <span class="bandcamp-choice__url">unitedhallucinations.bandcamp.com</span>
+        </a>
+        <a class="bandcamp-choice" href="https://ferretosan.bandcamp.com" target="_blank" rel="noopener noreferrer">
+          <span class="bandcamp-choice__name">Ferretosan</span>
+          <span class="bandcamp-choice__url">ferretosan.bandcamp.com</span>
+        </a>
+      </div>
+    </div>
+  </dialog>
 
 <script src="script.js"></script>
 </body>

@@ -138,3 +138,24 @@
   svg.appendChild(buildLayer('cyan'));
   svg.appendChild(buildLayer('magenta'));
 })();
+
+// Landing page: the Bandcamp mark opens a picker for the two storefronts.
+(function () {
+  var trigger = document.getElementById('bandcampTrigger');
+  var dialog = document.getElementById('bandcampDialog');
+  if (!trigger || !dialog) return;
+
+  trigger.addEventListener('click', function () {
+    if (typeof dialog.showModal === 'function') dialog.showModal();
+    else dialog.setAttribute('open', '');
+  });
+
+  // Close only on a click outside the panel, not on its padding.
+  dialog.addEventListener('click', function (event) {
+    if (event.target !== dialog) return;
+    var rect = dialog.getBoundingClientRect();
+    var outside = event.clientX < rect.left || event.clientX > rect.right ||
+      event.clientY < rect.top || event.clientY > rect.bottom;
+    if (outside) dialog.close();
+  });
+})();

@@ -6,6 +6,7 @@
   "scripts": {
     "sitemap": "node sitemap.js",
     "metadata": "node metadata.js",
-    "build": "npm run sitemap && npm run metadata"
+    "build": "npm run sitemap && npm run metadata",
+    "dev": "npx vite"
   }
 }
