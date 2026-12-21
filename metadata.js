@@ -185,6 +185,9 @@ function releasesOf(html, file, artist) {
 
   for (const iframe of html.matchAll(IFRAME)) {
     const [, attrs, inner] = iframe;
+    const src = (attrs.match(/\bsrc=(["'])([^"']*?)\1/i) || [])[2] || '';
+    if (!/bandcamp\.com\/EmbeddedPlayer/.test(src)) continue;
+
     const link = inner.match(ANCHOR);
     if (!link) {
       warn(file, 'an embed has no fallback <a>, so it has no title or url to describe');

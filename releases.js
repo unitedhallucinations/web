@@ -6,6 +6,6 @@
   var list = document.querySelector('.releases');
   if (!meta || !list) return;
 
-  var n = list.querySelectorAll('iframe').length;
+  var n = list.querySelectorAll('iframe[src*="bandcamp.com/EmbeddedPlayer"]').length;
   meta.textContent = n + (n === 1 ? ' release' : ' releases');
 })();
